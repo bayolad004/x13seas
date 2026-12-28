@@ -2,8 +2,7 @@
 
 ### Seasonal Adjustment in Stata Using X-13ARIMA-SEATS
 
-[![SSC](https://img.shields.io/badge/SSC-Available-blue)](https://ideas.repec.org/c/boc/bocode.html)
-[![GitHub release
+[![GitHub Release](https://img.shields.io/github/v/release/bayolad004/x13seas?display_name=tag&color=blue)](https://github.com/bayolad004/x13seas/releases)
 downloads](https://img.shields.io/github/downloads/bayolad004/x13seas/total?label=Downloads&color=brightgreen)](https://github.com/bayolad004/x13seas/releases)
 [![License:
 MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
